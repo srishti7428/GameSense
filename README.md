@@ -10,6 +10,10 @@ pinned: false
 
 # GameSense: Honor of Kings pro analytics
 
+**[Try the live demo](https://huggingface.co/spaces/Srishti777/GameSense)**
+
+<img width="1859" height="915" alt="GameSense dashboard showing Clash Lane win rates" src="https://github.com/user-attachments/assets/b4cb323e-9ae1-4cc8-9557-069f5b516b4a" />
+
 A dashboard exploring professional (KPL) Honor of Kings matches:
 role-based hero statistics, draft priorities and an experimental match estimate.
 
