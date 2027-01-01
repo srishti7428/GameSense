@@ -3,8 +3,8 @@ title: GameSense
 emoji: 🎮
 colorFrom: blue
 colorTo: purple
-sdk: docker
-app_port: 8501
+sdk: static
+app_file: index.html
 pinned: false
 ---
 
